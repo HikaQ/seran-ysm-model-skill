@@ -1,0 +1,4 @@
+interface:
+  display_name: "YSM 模型制作与调试"
+  short_description: "通用 YSM 模型工作流，覆盖方块建模、骨骼动作、穿模排查、手调合并与发布核验"
+  default_prompt: "请使用 $ysm-model-workflow 处理当前 YSM 模型任务，先检查工程与目标游戏版本，再完成本次需要的建模、调试或发布核验。"
